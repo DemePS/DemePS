@@ -21,7 +21,7 @@ Backend and AI engineer in Strasbourg, currently at Bloomind, and founder of [le
 
 ```bash
 pip install seedagent
-coding-agent -d path/to/project "Add input validation to the CLI"
+seedagent -d path/to/project "Add input validation to the CLI"
 ```
 
 It needs an Anthropic, Azure AI Foundry or DeepSeek key. [Setup instructions](https://github.com/DemePS/CodeAgent#configure)
