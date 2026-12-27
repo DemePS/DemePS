@@ -32,7 +32,7 @@ It needs an Anthropic, Azure AI Foundry or DeepSeek key. [Setup instructions](ht
 |---|---|
 | **Backend** | Python, FastAPI, Django, Pydantic, SQLAlchemy, Alembic, REST, WebSocket, pytest, C++ |
 | **AI integration** | Claude SDK, LangGraph, LangChain, Deep Agents SDK, Microsoft Agent Framework, Microsoft 365 Copilot, MCP, FastMCP, RAG, evaluations, prompt, tool and approval design |
-| **Data** | PostgreSQL, Azure SQL Server, MySQL, SQLite, Cosmos DB, Microsoft Fabric, Airflow, Spark, ETL pipelines, data warehousing, Talend, Markov models, statistics |
+| **Data** | PostgreSQL, Azure SQL Server, MySQL, SQLite, Cosmos DB, Microsoft Fabric, Airflow, Spark, ETL pipelines, data warehousing, Talend, Markov models, probabilistic graphical models, streaming data, statistics |
 | **Cloud and MLOps** | Azure (AI Foundry, Container Apps), AWS (Lambda, S3, EC2, RDS), Cloudflare Workers, Docker, Terraform, Linux, Git, GitHub Actions, GitLab CI, Jenkins, Azure DevOps, model versioning |
 | **Security and observability** | OAuth 2.0, OIDC, MSAL, Entra ID, RBAC, multi-tenant design, OpenTelemetry, LangSmith, Grafana |
 | **Frontend and desktop** | React, TypeScript, JavaScript, Vite, HTML, CSS, pywebview, PyInstaller, Windows and macOS installers |
